@@ -1,16 +1,16 @@
 {
-  "version": "1.2.2",
+  "version": "1.2.3",
   "description": "Zero-dependency Go storage and multi-protocol media server",
   "homepage": "https://github.com/Attumm/silo",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/Attumm/silo/releases/download/v1.2.2/silo_1.2.2_windows_amd64.zip",
-      "hash": "ef6f5708d84f9ac0f571737105d87c5c4e9bd36202609443062eb3d9753f027d"
+      "url": "https://github.com/Attumm/silo/releases/download/v1.2.3/silo_1.2.3_windows_amd64.zip",
+      "hash": "04a5549b48a8f7840bf811d8763fe0e327d4620422ae76c8a58081c9320dd4b7"
     },
     "arm64": {
-      "url": "https://github.com/Attumm/silo/releases/download/v1.2.2/silo_1.2.2_windows_arm64.zip",
-      "hash": "f5848ff7aed5dff5e5af1617b0b706694f5b3e15af52da796c4d8c9590e99cf8"
+      "url": "https://github.com/Attumm/silo/releases/download/v1.2.3/silo_1.2.3_windows_arm64.zip",
+      "hash": "80ab7178b9839b75767cacb01de91d953d6dfab4a67d716684f7e2fb48fadec8"
     }
   },
   "bin": "silo.exe",
